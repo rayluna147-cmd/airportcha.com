@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T12:48:14.175Z",
-  "pageCount": 32,
+  "generatedAt": "2026-11-29T02:03:27.498Z",
+  "pageCount": 33,
   "orphanCount": 0,
   "brokenLinkCount": 0,
   "orphans": [],
@@ -8,61 +8,67 @@
   "nodes": [
     {
       "path": "/",
-      "inbound": 93,
+      "inbound": 96,
       "outbound": 28,
       "clickDepth": 0
     },
     {
       "path": "/about/",
-      "inbound": 63,
+      "inbound": 65,
       "outbound": 8,
       "clickDepth": 1
     },
     {
+      "path": "/airport-peak-hour-troubleshooting-and-pitfall-guide/",
+      "inbound": 4,
+      "outbound": 16,
+      "clickDepth": 1
+    },
+    {
       "path": "/blog/",
-      "inbound": 65,
-      "outbound": 10,
+      "inbound": 68,
+      "outbound": 11,
       "clickDepth": 1
     },
     {
       "path": "/brands/",
-      "inbound": 78,
+      "inbound": 80,
       "outbound": 14,
       "clickDepth": 1
     },
     {
       "path": "/brands/edgenova/",
-      "inbound": 25,
+      "inbound": 27,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/brands/guangnianti/",
-      "inbound": 40,
+      "inbound": 42,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/brands/jilianyun/",
-      "inbound": 37,
+      "inbound": 39,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/brands/kexinyun/",
-      "inbound": 23,
+      "inbound": 25,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/brands/kuaili/",
-      "inbound": 36,
+      "inbound": 38,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/brands/speedworld/",
-      "inbound": 24,
+      "inbound": 26,
       "outbound": 10,
       "clickDepth": 1
     },
@@ -74,7 +80,7 @@
     },
     {
       "path": "/comparisons/",
-      "inbound": 67,
+      "inbound": 69,
       "outbound": 10,
       "clickDepth": 1
     },
@@ -92,15 +98,15 @@
     },
     {
       "path": "/guides/",
-      "inbound": 67,
+      "inbound": 69,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/how-to-choose-reliable-airport-2026/",
-      "inbound": 4,
+      "inbound": 2,
       "outbound": 21,
-      "clickDepth": 1
+      "clickDepth": 2
     },
     {
       "path": "/iplc-iepl-vs-transit-explained/",
@@ -110,19 +116,19 @@
     },
     {
       "path": "/knowledge/",
-      "inbound": 66,
+      "inbound": 68,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/pricing/",
-      "inbound": 3,
+      "inbound": 4,
       "outbound": 17,
       "clickDepth": 2
     },
     {
       "path": "/recommend/",
-      "inbound": 80,
+      "inbound": 83,
       "outbound": 23,
       "clickDepth": 1
     },
@@ -134,7 +140,7 @@
     },
     {
       "path": "/reviews/",
-      "inbound": 74,
+      "inbound": 76,
       "outbound": 14,
       "clickDepth": 1
     },

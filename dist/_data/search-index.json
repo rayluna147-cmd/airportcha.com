@@ -66,6 +66,12 @@
     "type": "文章"
   },
   {
+    "title": "机场晚高峰卡顿、断流与跑路避坑全攻略：2026 老用户省钱选型与排障手册",
+    "excerpt": "一到晚上八点半网页就转圈、看视频降画质、刚充完年付机场就失联？这篇深度避坑与排障长文把晚高峰卡顿根因、本地 5 步自救、月付省钱策略和 6 家白名单机场真实选型一次讲透。",
+    "url": "/airport-peak-hour-troubleshooting-and-pitfall-guide/",
+    "type": "文章"
+  },
+  {
     "title": "Clash Verge Rev 新手到进阶完全配置手册（Windows / macOS 保姆级图文思路）",
     "excerpt": "2026 年桌面端最好用的开源代理客户端非 Clash Verge Rev 莫属。这篇 5000 字保姆级手册手把手带你搞定安装、导入订阅、规则模式、TUN 虚拟网卡、AI 分流以及 90% 新手常见报错排查。",
     "url": "/clash-verge-rev-setup-guide/",
