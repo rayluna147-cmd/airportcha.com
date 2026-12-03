@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T02:03:27.498Z",
-  "pageCount": 33,
+  "generatedAt": "2026-12-03T02:04:18.504Z",
+  "pageCount": 34,
   "orphanCount": 0,
   "brokenLinkCount": 0,
   "orphans": [],
@@ -8,13 +8,13 @@
   "nodes": [
     {
       "path": "/",
-      "inbound": 96,
+      "inbound": 99,
       "outbound": 28,
       "clickDepth": 0
     },
     {
       "path": "/about/",
-      "inbound": 65,
+      "inbound": 67,
       "outbound": 8,
       "clickDepth": 1
     },
@@ -26,13 +26,13 @@
     },
     {
       "path": "/blog/",
-      "inbound": 68,
+      "inbound": 70,
       "outbound": 11,
       "clickDepth": 1
     },
     {
       "path": "/brands/",
-      "inbound": 80,
+      "inbound": 82,
       "outbound": 14,
       "clickDepth": 1
     },
@@ -44,13 +44,13 @@
     },
     {
       "path": "/brands/guangnianti/",
-      "inbound": 42,
+      "inbound": 44,
       "outbound": 10,
       "clickDepth": 1
     },
     {
       "path": "/brands/jilianyun/",
-      "inbound": 39,
+      "inbound": 41,
       "outbound": 10,
       "clickDepth": 1
     },
@@ -62,7 +62,7 @@
     },
     {
       "path": "/brands/kuaili/",
-      "inbound": 38,
+      "inbound": 40,
       "outbound": 10,
       "clickDepth": 1
     },
@@ -73,14 +73,20 @@
       "clickDepth": 1
     },
     {
+      "path": "/chatgpt-claude-gemini-unlock-and-routing-guide/",
+      "inbound": 4,
+      "outbound": 13,
+      "clickDepth": 1
+    },
+    {
       "path": "/clash-verge-rev-setup-guide/",
-      "inbound": 5,
+      "inbound": 6,
       "outbound": 12,
       "clickDepth": 1
     },
     {
       "path": "/comparisons/",
-      "inbound": 69,
+      "inbound": 71,
       "outbound": 10,
       "clickDepth": 1
     },
@@ -98,8 +104,8 @@
     },
     {
       "path": "/guides/",
-      "inbound": 69,
-      "outbound": 10,
+      "inbound": 72,
+      "outbound": 11,
       "clickDepth": 1
     },
     {
@@ -116,7 +122,7 @@
     },
     {
       "path": "/knowledge/",
-      "inbound": 68,
+      "inbound": 70,
       "outbound": 10,
       "clickDepth": 1
     },
@@ -128,19 +134,19 @@
     },
     {
       "path": "/recommend/",
-      "inbound": 83,
+      "inbound": 86,
       "outbound": 23,
       "clickDepth": 1
     },
     {
       "path": "/remote-work-network-optimization-guide/",
-      "inbound": 4,
+      "inbound": 2,
       "outbound": 11,
-      "clickDepth": 1
+      "clickDepth": 2
     },
     {
       "path": "/reviews/",
-      "inbound": 76,
+      "inbound": 78,
       "outbound": 14,
       "clickDepth": 1
     },

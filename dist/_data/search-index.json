@@ -48,6 +48,12 @@
     "type": "页面"
   },
   {
+    "title": "ChatGPT、Claude 与 Gemini 老是提示地区不支持或封号？2026 AI 专属分流与选节点实战指南",
+    "excerpt": "打开 ChatGPT 提示服务不可用、Claude 动不动弹验证码甚至封号、Gemini 进不去？这篇大白话实战指南带你搞定 Clash Verge Rev 和 Shadowrocket 的 AI 专属分流规则与防风控选节点技巧。",
+    "url": "/chatgpt-claude-gemini-unlock-and-routing-guide/",
+    "type": "文章"
+  },
+  {
     "title": "Trojan、VLESS 与 Hysteria2 协议怎么选？2026 真人大白话对比指南",
     "excerpt": "机场节点列表里经常看到 Trojan、VLESS、Shadowsocks、Hysteria2，到底选哪个更快更稳？这篇大白话指南不讲晦涩加密算法，只告诉你日常不同网络环境下该怎么挑。",
     "url": "/trojan-vless-hysteria2-comparison/",

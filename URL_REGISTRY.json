@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T02:03:27.497Z",
-  "count": 33,
+  "generatedAt": "2026-12-03T02:04:18.503Z",
+  "count": 34,
   "urls": [
     {
       "url": "https://airportcha.com/about/",
@@ -18,7 +18,7 @@
       "description": "一到晚上八点半网页就转圈、看视频降画质、刚充完年付机场就失联？这篇深度避坑与排障长文把晚高峰卡顿根因、本地 5 步自救、月付省钱策略和 6 家白名单机场真实选型一次讲透。",
       "h1": "机场晚高峰卡顿、断流与跑路避坑全攻略：2026 老用户省钱选型与排障手册",
       "canonical": "https://airportcha.com/airport-peak-hour-troubleshooting-and-pitfall-guide/",
-      "bytes": 40499
+      "bytes": 40497
     },
     {
       "url": "https://airportcha.com/blog/",
@@ -27,7 +27,7 @@
       "description": "聚焦全球网络科技趋势、跨境办公效率工具与行业动态。",
       "h1": "博客",
       "canonical": "https://airportcha.com/blog/",
-      "bytes": 24796
+      "bytes": 24793
     },
     {
       "url": "https://airportcha.com/brands/edgenova/",
@@ -36,7 +36,7 @@
       "description": "边缘节点正式品牌档案：¥25 / 月（原价 · 100GB），专属优惠码 xk808，支持全平台主流客户端。",
       "h1": "边缘节点 (EdgeNova)",
       "canonical": "https://airportcha.com/brands/edgenova/",
-      "bytes": 28202
+      "bytes": 28201
     },
     {
       "url": "https://airportcha.com/brands/guangnianti/",
@@ -45,7 +45,7 @@
       "description": "光年梯（GuangNianTi）是 AIRPORTCHA 当前核心主推品牌（PRIMARY），主打跨境办公、AI 工具适配与多平台稳定接入。",
       "h1": "光年梯 (GuangNianTi)",
       "canonical": "https://airportcha.com/brands/guangnianti/",
-      "bytes": 30137
+      "bytes": 30136
     },
     {
       "url": "https://airportcha.com/brands/",
@@ -63,7 +63,7 @@
       "description": "极连云正式品牌档案：¥18 / 月（原价 · 100GB），专属优惠码 JLY888，支持全平台主流客户端。",
       "h1": "极连云 (JiLianYun)",
       "canonical": "https://airportcha.com/brands/jilianyun/",
-      "bytes": 28207
+      "bytes": 28206
     },
     {
       "url": "https://airportcha.com/brands/kexinyun/",
@@ -72,7 +72,7 @@
       "description": "可信云正式品牌档案：¥15 / 月（原价 · 60GB），专属优惠码 kxy80，支持全平台主流客户端。",
       "h1": "可信云 (Kosing / KeXinYun)",
       "canonical": "https://airportcha.com/brands/kexinyun/",
-      "bytes": 28179
+      "bytes": 28178
     },
     {
       "url": "https://airportcha.com/brands/kuaili/",
@@ -81,7 +81,7 @@
       "description": "快狸正式品牌档案：¥15 / 月（原价 · 50GB），专属优惠码 kl888，支持全平台主流客户端。",
       "h1": "快狸 (KuaiLi)",
       "canonical": "https://airportcha.com/brands/kuaili/",
-      "bytes": 28124
+      "bytes": 28123
     },
     {
       "url": "https://airportcha.com/brands/speedworld/",
@@ -90,7 +90,16 @@
       "description": "速界正式品牌档案：¥15 / 月（原价 · 50GB），专属优惠码 sujie888，支持全平台主流客户端。",
       "h1": "速界 (SpeedWorld)",
       "canonical": "https://airportcha.com/brands/speedworld/",
-      "bytes": 28166
+      "bytes": 28165
+    },
+    {
+      "url": "https://airportcha.com/chatgpt-claude-gemini-unlock-and-routing-guide/",
+      "path": "/chatgpt-claude-gemini-unlock-and-routing-guide/",
+      "title": "ChatGPT、Claude 与 Gemini 老是提示地区不支持或封号？2026 AI 专属分流与选节点实战指南 &#8211; AIRPORTCHA",
+      "description": "打开 ChatGPT 提示服务不可用、Claude 动不动弹验证码甚至封号、Gemini 进不去？这篇大白话实战指南带你搞定 Clash Verge Rev 和 Shadowrocket 的 AI 专属分流规则与防风控选节点技巧。",
+      "h1": "ChatGPT、Claude 与 Gemini 老是提示地区不支持或封号？2026 AI 专属分流与选节点实战指南",
+      "canonical": "https://airportcha.com/chatgpt-claude-gemini-unlock-and-routing-guide/",
+      "bytes": 40719
     },
     {
       "url": "https://airportcha.com/clash-verge-rev-setup-guide/",
@@ -99,7 +108,7 @@
       "description": "2026 年桌面端最好用的开源代理客户端非 Clash Verge Rev 莫属。这篇 5000 字保姆级手册手把手带你搞定安装、导入订阅、规则模式、TUN 虚拟网卡、AI 分流以及 90% 新手常见报错排查。",
       "h1": "Clash Verge Rev 新手到进阶完全配置手册（Windows / macOS 保姆级图文思路）",
       "canonical": "https://airportcha.com/clash-verge-rev-setup-guide/",
-      "bytes": 39930
+      "bytes": 39928
     },
     {
       "url": "https://airportcha.com/comparisons/guangnianti-vs-jilianyun/",
@@ -117,7 +126,7 @@
       "description": "AIRPORTCHA 机场品牌横向对比：多维度对比主流服务商的线路质量、价格与适用场景。",
       "h1": "品牌横向比较",
       "canonical": "https://airportcha.com/comparisons",
-      "bytes": 22817
+      "bytes": 22815
     },
     {
       "url": "https://airportcha.com/comparisons/kuaili-kexinyun-edgenova-speedworld-comparison/",
@@ -135,7 +144,7 @@
       "description": "覆盖 Windows、macOS、iOS、Android 与路由器的客户端安装与分流规则实战教程。",
       "h1": "使用教程",
       "canonical": "https://airportcha.com/guides/",
-      "bytes": 23941
+      "bytes": 24834
     },
     {
       "url": "https://airportcha.com/how-to-choose-reliable-airport-2026/",
@@ -144,7 +153,7 @@
       "description": "买机场最怕花钱买罪受：晚高峰卡成 PPT、刚买年付就跑路、流量虚标看不懂。这篇 5000 字大白话指南把线路、协议、计费陷阱、晚高峰自测和 6 家白名单机场真实算账一次讲透。",
       "h1": "2026 年如何挑选靠谱的机场服务？老用户血泪避坑与真实算账全指南",
       "canonical": "https://airportcha.com/how-to-choose-reliable-airport-2026/",
-      "bytes": 45654
+      "bytes": 45652
     },
     {
       "url": "https://airportcha.com/",
@@ -153,7 +162,7 @@
       "description": "欢迎来到 AIRPORTCHA —— 独立网络科技资讯与多品牌机场评测平台。",
       "h1": "以透明实测与多品牌对比，做好每一次机场推荐与网络服务选择",
       "canonical": "https://airportcha.com/",
-      "bytes": 58540
+      "bytes": 58527
     },
     {
       "url": "https://airportcha.com/iplc-iepl-vs-transit-explained/",
@@ -162,7 +171,7 @@
       "description": "买机场天天看到 IPLC、IEPL、BGP 中转、公网直连这些缩写，到底有什么区别？是不是非得买专线不可？这篇大白话科普帮你把底层原理和省钱逻辑一次讲明白。",
       "h1": "IPLC、IEPL 与公网中转彻底讲透：别再被机场宣传词忽悠（2026 真人科普）",
       "canonical": "https://airportcha.com/iplc-iepl-vs-transit-explained/",
-      "bytes": 35934
+      "bytes": 35932
     },
     {
       "url": "https://airportcha.com/knowledge/",
@@ -171,7 +180,7 @@
       "description": "系统讲解 Trojan、VLESS、Hysteria2、IPLC/IEPL 专线及 DNS 防泄漏等网络基础知识。",
       "h1": "网络知识",
       "canonical": "https://airportcha.com/knowledge/",
-      "bytes": 23922
+      "bytes": 23920
     },
     {
       "url": "https://airportcha.com/pricing/",
@@ -180,7 +189,7 @@
       "description": "一、机场服务主流计费周期解析 目前主流机场服务主要提供月付、季付、年付及按量不限时四类计费周期。AIRPORTCHA 严格区分不同计费周期，绝不将年付折合月均价与单月付价格混排误导用户。实时售价、流量配额与限时优惠请始终以各品牌官方结算页为准。 二、白名单品牌套餐价格矩阵 三、购买套餐前必查的 4 项条款 节",
       "h1": "机场价格与套餐对比中心",
       "canonical": "https://airportcha.com/pricing/",
-      "bytes": 27854
+      "bytes": 27852
     },
     {
       "url": "https://airportcha.com/recommend/",
@@ -189,7 +198,7 @@
       "description": "AIRPORTCHA 机场推荐与品牌排行榜：基于晚高峰稳定性、价格套餐、协议支持与流媒体/AI 解锁维度客观对比多品牌机场服务，提供按需求选购指南与透明评测方法。",
       "h1": "机场推荐与品牌排行榜",
       "canonical": "https://airportcha.com/recommend/",
-      "bytes": 50759
+      "bytes": 50757
     },
     {
       "url": "https://airportcha.com/remote-work-network-optimization-guide/",
@@ -198,7 +207,7 @@
       "description": "写代码 Git 推送超时、SSH 连海外服务器隔几分钟就断、Cursor/ChatGPT 动不动报错？这篇 5000 字实战指南从客户端 TUN 模式、终端代理、国内源直连到主备双机场容灾，帮你把办公网络调教得稳如磐石。",
       "h1": "跨境远程办公与开发者网络优化指南：告别卡顿、SSH 断连与 AI 报错的实战方案",
       "canonical": "https://airportcha.com/remote-work-network-optimization-guide/",
-      "bytes": 37766
+      "bytes": 37764
     },
     {
       "url": "https://airportcha.com/reviews/edgenova-review/",
@@ -207,7 +216,7 @@
       "description": "客观聊边缘节点（EdgeNova）：打折前 25 元/月含 100G 流量，可用优惠码 xk808。讲清楚为什么它排在第五名，以及哪类技术用户最适合买它。",
       "h1": "边缘节点真实评测（2026 排名第 5）：原价 25 元 100G + 优惠码 xk808，开发者向为什么排第五？",
       "canonical": "https://airportcha.com/reviews/edgenova-review/",
-      "bytes": 40352
+      "bytes": 40350
     },
     {
       "url": "https://airportcha.com/reviews/guangnianti-review/",
@@ -216,7 +225,7 @@
       "description": "实话实说聊光年梯：打折前 18 元/月给 120G 流量，结账还能用优惠码 GNT80。把 6 家机场摆在一起算账后，告诉你为什么光年梯稳坐第一名。",
       "h1": "光年梯真实评测（2026 排名第 1）：原价 18 元给 120G 流量，为什么我们把它排在榜首？",
       "canonical": "https://airportcha.com/reviews/guangnianti-review/",
-      "bytes": 41842
+      "bytes": 41840
     },
     {
       "url": "https://airportcha.com/reviews/",
@@ -225,7 +234,7 @@
       "description": "AIRPORTCHA 深度品牌评测：独立实测各大机场服务的晚高峰速度、稳定性、流媒体与 AI 解锁表现。",
       "h1": "品牌深度评测",
       "canonical": "https://airportcha.com/reviews",
-      "bytes": 26258
+      "bytes": 26252
     },
     {
       "url": "https://airportcha.com/reviews/jilianyun-review/",
@@ -234,7 +243,7 @@
       "description": "极连云为什么排第二？打折前 18 元/月给 100G 流量，可用优惠码 JLY888。和榜首光年梯实打实对比，聊聊它适合谁、怎么买最划算。",
       "h1": "极连云真实评测（2026 排名第 2）：原价 18 元 100G 流量 + 优惠码 JLY888，稳健均衡的第二主力",
       "canonical": "https://airportcha.com/reviews/jilianyun-review/",
-      "bytes": 40574
+      "bytes": 40572
     },
     {
       "url": "https://airportcha.com/reviews/kexinyun-review/",
@@ -243,7 +252,7 @@
       "description": "可信云为什么排第六？打折前 15 元/月给 60G 流量（比同价位多 10G），结账还能用优惠码 kxy80。实话聊聊它的定位和为什么适合做备用线。",
       "h1": "可信云真实评测（2026 排名第 6）：原价 15 元给 60G + 优惠码 kxy80，被低估的稳健备用之选",
       "canonical": "https://airportcha.com/reviews/kexinyun-review/",
-      "bytes": 40196
+      "bytes": 40194
     },
     {
       "url": "https://airportcha.com/reviews/kuaili-review/",
@@ -252,7 +261,7 @@
       "description": "快狸为什么排在第三名？打折前 15 元/月含 50G 流量，结账用优惠码 kl888 更省。真实拆解 15 元档位怎么选，适合哪些轻中度用户。",
       "h1": "快狸真实评测（2026 排名第 3）：原价 15 元 50G + 优惠码 kl888，新手低门槛入门首选",
       "canonical": "https://airportcha.com/reviews/kuaili-review/",
-      "bytes": 40242
+      "bytes": 40240
     },
     {
       "url": "https://airportcha.com/reviews/speedworld-review/",
@@ -261,7 +270,7 @@
       "description": "速界（SpeedWorld）为什么排第四？打折前 15 元/月含 50G 流量，结账填优惠码 sujie888。客观聊聊速界的优缺点和适合人群。",
       "h1": "速界真实评测（2026 排名第 4）：原价 15 元 50G + 优惠码 sujie888，实用亲民的日常选择",
       "canonical": "https://airportcha.com/reviews/speedworld-review/",
-      "bytes": 40273
+      "bytes": 40271
     },
     {
       "url": "https://airportcha.com/shadowrocket-ios-rules-guide/",
@@ -270,7 +279,7 @@
       "description": "苹果手机装好小火箭却老是断网、耗电飞快、国内 App 变慢？这篇大白话实战攻略手把手教你调教全局路由、按需连接、自动测速与流媒体/AI 分流，一次配好省心一整年。",
       "h1": "iOS Shadowrocket（小火箭）分流规则、延迟测速与防断流完全攻略（2026）",
       "canonical": "https://airportcha.com/shadowrocket-ios-rules-guide/",
-      "bytes": 38222
+      "bytes": 38220
     },
     {
       "url": "https://airportcha.com/stable-airports/",
@@ -279,7 +288,7 @@
       "description": "一、稳定机场核心判断标准 判断一款机场服务是否稳定，不能只看非高峰时段的单次测速峰值，而应重点考察工作日晚高峰（20:00–23:30）的丢包率、往返延迟抖动、多入口容灾能力以及客户端订阅更新稳定性。AIRPORTCHA 坚持客观透明原则：在没有跨运营商持续实测数据时，绝不武断宣称某品牌绝对最稳定，而是建议用",
       "h1": "稳定机场推荐与选购标准",
       "canonical": "https://airportcha.com/stable-airports/",
-      "bytes": 36217
+      "bytes": 36215
     },
     {
       "url": "https://airportcha.com/trojan-vless-hysteria2-comparison/",
@@ -288,7 +297,7 @@
       "description": "机场节点列表里经常看到 Trojan、VLESS、Shadowsocks、Hysteria2，到底选哪个更快更稳？这篇大白话指南不讲晦涩加密算法，只告诉你日常不同网络环境下该怎么挑。",
       "h1": "Trojan、VLESS 与 Hysteria2 协议怎么选？2026 真人大白话对比指南",
       "canonical": "https://airportcha.com/trojan-vless-hysteria2-comparison/",
-      "bytes": 36054
+      "bytes": 36052
     },
     {
       "url": "https://airportcha.com/value-airports/",
@@ -297,7 +306,7 @@
       "description": "一、什么是真正的「高性价比机场」？ 评估机场服务的性价比，不能只看最低起步标价或名义上的超大流量，而应计算「晚高峰有效可用流量的单位成本」。如果一款超低价服务在晚高峰频繁断流、无法打开常用海外网站与 AI 工具，其实际使用价值反而低于价格适中但全天候流畅的稳健方案。 二、白名单多品牌综合对比 三、不同预算与计",
       "h1": "性价比机场推荐与套餐价值分析",
       "canonical": "https://airportcha.com/value-airports/",
-      "bytes": 30186
+      "bytes": 30184
     }
   ]
 }

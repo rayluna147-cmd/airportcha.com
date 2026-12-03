@@ -1,134 +1,138 @@
 {
   "/": {
-    "lastmod": "2026-11-29",
-    "hash": "b6bdd53f67e6ece9"
+    "lastmod": "2026-12-03",
+    "hash": "8b06d5870bfd20dc"
   },
   "/brands/": {
-    "lastmod": "2026-11-29",
-    "hash": "df8e458083dbf045"
+    "lastmod": "2026-12-03",
+    "hash": "2d9a978c7be616d9"
   },
   "/reviews/": {
-    "lastmod": "2026-11-29",
-    "hash": "17e4dd1e73795c5a"
+    "lastmod": "2026-12-03",
+    "hash": "e8b435e9fc850076"
   },
   "/comparisons/": {
-    "lastmod": "2026-11-29",
-    "hash": "9046bc2f814052ad"
+    "lastmod": "2026-12-03",
+    "hash": "17f48450543d2a78"
   },
   "/about/": {
-    "lastmod": "2026-11-29",
-    "hash": "d13da91935770d17"
+    "lastmod": "2026-12-03",
+    "hash": "2902d6613dbc7e97"
   },
   "/pricing/": {
-    "lastmod": "2026-11-29",
-    "hash": "1b75303a8a36068f"
+    "lastmod": "2026-12-03",
+    "hash": "c4c9ed3d25113686"
   },
   "/value-airports/": {
-    "lastmod": "2026-11-29",
-    "hash": "5deae4e7252aed4f"
+    "lastmod": "2026-12-03",
+    "hash": "396bee99ba541ab3"
   },
   "/stable-airports/": {
-    "lastmod": "2026-11-29",
-    "hash": "0df34079ee152d68"
+    "lastmod": "2026-12-03",
+    "hash": "38b5ef1254148a14"
   },
   "/knowledge/": {
-    "lastmod": "2026-11-29",
-    "hash": "c23a9d7b03928d41"
+    "lastmod": "2026-12-03",
+    "hash": "ca486f241de3bc10"
   },
   "/guides/": {
-    "lastmod": "2026-11-29",
-    "hash": "3f1da3b577522451"
+    "lastmod": "2026-12-03",
+    "hash": "d105cc61a6fcd96b"
   },
   "/blog/": {
-    "lastmod": "2026-11-29",
-    "hash": "9dee65d0aed140f4"
+    "lastmod": "2026-12-03",
+    "hash": "a35c1a78f3049d7f"
   },
   "/recommend/": {
-    "lastmod": "2026-11-29",
-    "hash": "0f4bb1a09d70301b"
+    "lastmod": "2026-12-03",
+    "hash": "aad6b47da825e95c"
+  },
+  "/chatgpt-claude-gemini-unlock-and-routing-guide/": {
+    "lastmod": "2026-12-03",
+    "hash": "7044f6221998282a"
   },
   "/trojan-vless-hysteria2-comparison/": {
-    "lastmod": "2026-11-29",
-    "hash": "3e0385c116df9867"
+    "lastmod": "2026-12-03",
+    "hash": "d17f4ef04925b3d5"
   },
   "/iplc-iepl-vs-transit-explained/": {
-    "lastmod": "2026-11-29",
-    "hash": "ae57a07321873cf2"
+    "lastmod": "2026-12-03",
+    "hash": "1c5d64c97d71a1c4"
   },
   "/shadowrocket-ios-rules-guide/": {
-    "lastmod": "2026-11-29",
-    "hash": "6f0f050a275a1b87"
+    "lastmod": "2026-12-03",
+    "hash": "0847ed86e6b2a7c2"
   },
   "/airport-peak-hour-troubleshooting-and-pitfall-guide/": {
-    "lastmod": "2026-11-29",
-    "hash": "9c5a7d6f916578ef"
+    "lastmod": "2026-12-03",
+    "hash": "35f0e3b13b162566"
   },
   "/clash-verge-rev-setup-guide/": {
-    "lastmod": "2026-11-29",
-    "hash": "20050aa98da2932b"
+    "lastmod": "2026-12-03",
+    "hash": "1e18fb3c78732da8"
   },
   "/remote-work-network-optimization-guide/": {
-    "lastmod": "2026-11-29",
-    "hash": "a73f0dc1d6879b69"
+    "lastmod": "2026-12-03",
+    "hash": "feeab3d957e9c6f1"
   },
   "/how-to-choose-reliable-airport-2026/": {
-    "lastmod": "2026-11-29",
-    "hash": "131384191d38e157"
+    "lastmod": "2026-12-03",
+    "hash": "d32a4f84aa6a0e88"
   },
   "/brands/kexinyun/": {
-    "lastmod": "2026-11-29",
-    "hash": "8971d079c262f6c7"
+    "lastmod": "2026-12-03",
+    "hash": "9da33e69bb779e5c"
   },
   "/brands/edgenova/": {
-    "lastmod": "2026-11-29",
-    "hash": "9f6ca241658a6566"
+    "lastmod": "2026-12-03",
+    "hash": "da4aeb3e687999f5"
   },
   "/brands/speedworld/": {
-    "lastmod": "2026-11-29",
-    "hash": "91bc18c80c075230"
+    "lastmod": "2026-12-03",
+    "hash": "e15e600afa120242"
   },
   "/brands/kuaili/": {
-    "lastmod": "2026-11-29",
-    "hash": "9006bff207fa09fb"
+    "lastmod": "2026-12-03",
+    "hash": "1fa834eb5fdb032a"
   },
   "/brands/jilianyun/": {
-    "lastmod": "2026-11-29",
-    "hash": "4eb33ea47ce3960f"
+    "lastmod": "2026-12-03",
+    "hash": "437d71a74f54cde7"
   },
   "/brands/guangnianti/": {
-    "lastmod": "2026-11-29",
-    "hash": "3e7ea37b68713f1b"
+    "lastmod": "2026-12-03",
+    "hash": "33030ac6acc0b01a"
   },
   "/reviews/kexinyun-review/": {
-    "lastmod": "2026-11-29",
-    "hash": "bc8ed8a58f024c7a"
+    "lastmod": "2026-12-03",
+    "hash": "9dbb40bedc6e9352"
   },
   "/reviews/edgenova-review/": {
-    "lastmod": "2026-11-29",
-    "hash": "c4ad4ca986e9d352"
+    "lastmod": "2026-12-03",
+    "hash": "3fa4a7c9fc533525"
   },
   "/reviews/speedworld-review/": {
-    "lastmod": "2026-11-29",
-    "hash": "cf825f69b0dd9e21"
+    "lastmod": "2026-12-03",
+    "hash": "78c8704b18565513"
   },
   "/reviews/kuaili-review/": {
-    "lastmod": "2026-11-29",
-    "hash": "7a0d8bb510428d2a"
+    "lastmod": "2026-12-03",
+    "hash": "0acad945d3d96118"
   },
   "/reviews/jilianyun-review/": {
-    "lastmod": "2026-11-29",
-    "hash": "ab1403ff64e4e251"
+    "lastmod": "2026-12-03",
+    "hash": "cfac924160798113"
   },
   "/reviews/guangnianti-review/": {
-    "lastmod": "2026-11-29",
-    "hash": "05c96580d91aa82a"
+    "lastmod": "2026-12-03",
+    "hash": "c29ab346efec9251"
   },
   "/comparisons/kuaili-kexinyun-edgenova-speedworld-comparison/": {
-    "lastmod": "2026-11-29",
-    "hash": "df2f204848032c32"
+    "lastmod": "2026-12-03",
+    "hash": "ffc803ba04cd0536"
   },
   "/comparisons/guangnianti-vs-jilianyun/": {
-    "lastmod": "2026-11-29",
-    "hash": "56f1dd4be70211ca"
+    "lastmod": "2026-12-03",
+    "hash": "92802bc85d96c29b"
   }
 }
