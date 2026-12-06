@@ -15,8 +15,11 @@ function airportcha_has_external_seo_plugin() {
  */
 function airportcha_filter_document_title( $title ) {
 	if ( ! airportcha_has_external_seo_plugin() ) {
+		if ( is_front_page() ) {
+			return '机场推荐｜2026稳定机场、性价比机场与选择指南 - AIRPORTCHA';
+		}
 		if ( is_page( 'recommend' ) ) {
-			return '机场推荐与排行榜：稳定性、价格、套餐及品牌对比 | AIRPORTCHA';
+			return '2026机场排行榜：稳定性、价格、套餐及品牌对比 | AIRPORTCHA';
 		}
 		if ( is_singular( 'brand' ) ) {
 			$custom = get_post_meta( get_the_ID(), '_ac_seo_title', true );
@@ -39,8 +42,11 @@ function airportcha_output_seo_head() {
 		$url         = home_url( add_query_arg( array(), $GLOBALS['wp']->request ) );
 		$og_image    = '';
 
-		if ( is_page( 'recommend' ) ) {
-			$description = 'AIRPORTCHA 机场推荐与品牌排行榜：基于晚高峰稳定性、价格套餐、协议支持与流媒体/AI 解锁维度客观对比多品牌机场服务，提供按需求选购指南与透明评测方法。';
+		if ( is_front_page() ) {
+			$description = '2026机场推荐指南，整理稳定机场、性价比机场品牌评测、套餐价格、线路类型、流量规则与客户端兼容信息，涵盖Clash、小火箭、Windows、Mac、Android及Linux客户端，帮助用户了解机场选择标准并比较不同品牌的特点与使用场景。';
+			$url         = home_url( '/' );
+		} elseif ( is_page( 'recommend' ) ) {
+			$description = '2026机场排行榜与综合选型中心：基于晚高峰稳定性、价格套餐、协议支持与流媒体/AI 解锁维度客观对比多品牌机场服务，提供按需求选购指南与透明评测方法。';
 			$url         = get_permalink();
 		} elseif ( is_singular() ) {
 			$post_id = get_the_ID();

@@ -6,10 +6,10 @@ get_header();
 <section class="ac-hero">
 	<div class="ac-container">
 		<div class="ac-hero-inner">
-			<span class="ac-hero-eyebrow">独立网络科技媒体 · 多品牌机场推荐与评测数据库</span>
-			<h1>以透明实测与多品牌对比，做好每一次机场推荐与网络服务选择</h1>
+			<span class="ac-hero-eyebrow">2026 机场推荐指南 · 多品牌稳定机场与性价比机场评测数据库</span>
+			<h1>机场推荐：2026稳定机场、性价比机场与选择指南</h1>
 			<p>
-				AIRPORTCHA 面向全球中文用户持续追踪主流机场品牌，提供独立晚高峰评测、同周期套餐对比、客户端教程与网络协议知识库。
+				AIRPORTCHA 面向全球中文用户整理 2026 机场推荐、稳定机场与性价比机场品牌评测、套餐价格对比、线路类型分析，以及 Clash、小火箭等 Windows、Mac、iOS、Android 与 Linux 客户端兼容指南。
 			</p>
 			<div class="ac-hero-actions">
 				<a class="ac-btn ac-btn-primary" href="<?php echo esc_url( home_url( '/recommend/' ) ); ?>">查看机场推荐排行榜</a>

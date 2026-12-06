@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 
 const ROOT = process.cwd();
@@ -130,4 +130,53 @@ ${graphNodes.map(n => `| \`${n.path}\` | ${n.inbound} | ${n.outbound} | ${n.clic
 `;
 
 writeFileSync(resolve(ROOT, 'SEO_AUDIT_FINAL.md'), md, 'utf8');
-console.log(`[audit-seo] 完成！扫描 ${graphNodes.length} 页 | 孤立页=${orphans.length} | 失效内链=${brokenInternalLinks.length} | /recommend/ 入站内链=${recommendNode ? recommendNode.inbound : 0}`);
+
+// 生成 docs/seo/title-audit.csv
+const seoDocsDir = resolve(ROOT, 'docs', 'seo');
+mkdirSync(seoDocsDir, { recursive: true });
+const csvEscape = (v) => `"${String(v ?? '').replace(/"/g, '""').replace(/\r?\n/g, ' ')}"`;
+const titleCounts = new Map();
+for (const item of urlRegistry) {
+  titleCounts.set(item.title, (titleCounts.get(item.title) || 0) + 1);
+}
+const inferPrimaryKeyword = (path, title) => {
+  if (path === '/') return '机场推荐';
+  if (path === '/recommend/') return '2026机场排行榜';
+  if (path === '/brands/') return '机场品牌目录';
+  if (path === '/reviews/') return '机场深度评测';
+  if (path === '/comparisons/') return '机场横向对比';
+  if (path === '/pricing/') return '机场套餐价格对比';
+  if (path === '/blog/') return '机场博客与避坑指南';
+  if (path === '/guides/') return '机场客户端使用教程';
+  if (path === '/knowledge/') return '网络协议与节点知识';
+  if (path === '/about/') return '关于AIRPORTCHA';
+  return (title.split(/[｜|—\-：:]/)[0] || '').trim() || '机场评测';
+};
+const csvRows = [
+  'URL,HTML Title,H1,Meta Description,Canonical,Primary Keyword,Status',
+  ...urlRegistry
+    .slice()
+    .sort((a, b) => a.path.localeCompare(b.path))
+    .map((item) => {
+      const issues = [];
+      if (!item.title) issues.push('MISSING_TITLE');
+      if (titleCounts.get(item.title) > 1) issues.push('DUPLICATE_TITLE');
+      if (!item.h1) issues.push('MISSING_H1');
+      if (!item.description) issues.push('MISSING_META_DESC');
+      if (!item.canonical) issues.push('MISSING_CANONICAL');
+      const status = issues.length === 0 ? 'OK' : issues.join(';');
+      const kw = inferPrimaryKeyword(item.path, item.title);
+      return [
+        csvEscape(item.url),
+        csvEscape(item.title),
+        csvEscape(item.h1),
+        csvEscape(item.description),
+        csvEscape(item.canonical),
+        csvEscape(kw),
+        csvEscape(status),
+      ].join(',');
+    }),
+];
+writeFileSync(resolve(seoDocsDir, 'title-audit.csv'), '\uFEFF' + csvRows.join('\n') + '\n', 'utf8');
+
+console.log(`[audit-seo] 完成！扫描 ${graphNodes.length} 页 | 孤立页=${orphans.length} | 失效内链=${brokenInternalLinks.length} | /recommend/ 入站内链=${recommendNode ? recommendNode.inbound : 0} | 已输出 docs/seo/title-audit.csv`);
